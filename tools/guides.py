@@ -457,7 +457,7 @@ GUIDES = [
   desc='How to get your small business on Google and Google Maps: a free Business Profile, reviews, a proper website and local pages, in plain, practical steps.',
   h1='How to get your business <mark class="hl hl--green">on Google</mark>', h1_text='How to get your small business on Google',
   lede='Being on Google isn’t magic, and it doesn’t need to cost a fortune. These are the steps I take for my own business and my clients’, in the order that makes the most difference.',
-  short='<p>Start with a free <b>Google Business Profile</b>: it’s what puts you on Google Maps and in the local results. Then <b>ask happy customers for reviews</b>, keep your name, address and phone number the same everywhere, and give Google a <b>proper website</b> with a page for each main service and the areas you cover.</p>',
+  short='<p>Start with a free <b>Google Business Profile</b>: it’s what puts you on Google Maps and in the local results. Then <b>ask every customer for a review</b>, keep your name, address and phone number the same everywhere, and give Google a <b>proper website</b> with a page for each main service and the areas you cover.</p>',
   body='''
         <h2>1. Set up your Google Business Profile</h2>
         <p>This is the box that appears on the right of Google, or at the top on a phone, with your hours, reviews, photos and a map. It’s free, and for a local business it’s the single most useful thing you can do.</p>
@@ -471,10 +471,10 @@ GUIDES = [
         <p>Then fill in everything: opening hours, phone number, website, services, a short description in plain English and plenty of real photos of your work, your team and your van or premises.</p>
 
         <h2>2. Get reviews, and reply to them</h2>
-        <p>Reviews help people choose you, and they help Google decide who to show. The trick is to ask at the right moment: just after a job has gone well.</p>
+        <p>Reviews help people choose you, and they help Google decide who to show. The trick is to ask at the right moment: just after you’ve finished a job.</p>
         <ul>
           <li>Your profile gives you a link that goes straight to the review box. Send it by text or WhatsApp.</li>
-          <li>Ask every happy customer, not just your favourites. A steady trickle looks better than a sudden burst.</li>
+          <li>Ask every customer, not just the happy ones. A steady trickle looks better than a sudden burst.</li>
           <li>Reply to every review, good or bad, politely and briefly.</li>
           <li>Never pay for reviews, offer discounts for them or write your own. It’s against Google’s rules and can get reviews removed.</li>
         </ul>
@@ -518,7 +518,7 @@ GUIDES = [
   faqs=[('Is a Google Business Profile free?', 'Yes. Setting up and keeping a Google Business Profile is free. You only pay if you choose to run Google adverts, which is separate.'),
         ('Do I need a website to be on Google?', 'Not to appear on Google Maps: a Business Profile does that on its own. But a website gives Google much more to go on, helps you show up for more searches, and gives customers a reason to choose you.'),
         ('Can I be on Google Maps without a shop?', 'Yes. If you go to your customers, you can hide your address and list the towns and areas you cover instead.'),
-        ('How do I get more Google reviews?', 'Ask straight after a job goes well, and send the review link from your profile by text or WhatsApp. Ask every happy customer, and reply to every review.'),
+        ('How do I get more Google reviews?', 'Ask straight after a job is finished, and send the review link from your profile by text or WhatsApp. Ask every customer, not only the happy ones, and reply to every review.'),
         ('Why isn’t my business showing on Google?', 'The usual reasons are an unverified profile, a new website Google hasn’t found yet, no pages about your service or town, or details that don’t match across the web. Search Console will show you what Google has found.'),
         ('Can you guarantee I’ll be top of Google?', 'No, and be wary of anyone who says they can. What I can do is set your site up properly, so you have the best chance of being found.')],
   cta_h='Want to be found on Google? <mark class="hl">Let’s talk.</mark>',
